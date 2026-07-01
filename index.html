@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <title>Rechnen mit Peppa Wutz</title>
+
+  <!-- PWA / iOS: installierbar, Vollbild, App-Icon -->
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#F16DA1" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Rechnen" />
+  <link rel="apple-touch-icon" href="assets/images/icon-180.png" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Hinweis, wenn das Tablet im Hochformat gehalten wird -->
+  <div id="rotate-hint" class="rotate-hint">
+    <div class="rotate-icon">📱↻</div>
+    <p>Bitte dreh dein Tablet ins Querformat!</p>
+  </div>
+
+  <div id="app">
+
+    <!-- ============ STARTBILDSCHIRM / LEKTIONS-KARTE ============ -->
+    <section id="screen-start" class="screen is-active">
+      <div class="start-header">
+        <h1 class="game-title">🐷 Rechnen mit Peppa&nbsp;Wutz</h1>
+        <p class="game-subtitle">Tippe auf eine Unterrichtsstunde</p>
+      </div>
+      <div id="lesson-map" class="lesson-map">
+        <!-- Lektions-Buttons werden per JS erzeugt -->
+      </div>
+      <button id="btn-reset-progress" class="text-btn" type="button">Fortschritt zurücksetzen</button>
+    </section>
+
+    <!-- ============ SPIELBILDSCHIRM ============ -->
+    <section id="screen-game" class="screen">
+      <header class="game-bar">
+        <button id="btn-home" class="round-btn" type="button" aria-label="Zurück zur Auswahl">🏠</button>
+        <div id="task-progress" class="task-progress">
+          <!-- 4 Sternchen für den Aufgaben-Fortschritt -->
+        </div>
+        <button id="btn-replay" class="round-btn" type="button" aria-label="Aufgabe nochmal anhören">🔊</button>
+      </header>
+
+      <div class="instruction-bar">
+        <img class="narrator-face" src="assets/images/teacher.svg" alt="Erzählerin" />
+        <p id="instruction-text">…</p>
+      </div>
+
+      <main id="play-area" class="play-area">
+        <!-- Aufgaben-Inhalt wird per JS erzeugt -->
+      </main>
+
+      <footer id="answer-area" class="answer-area">
+        <!-- Antwort-Buttons werden per JS erzeugt -->
+      </footer>
+
+      <!-- Feedback-Overlay (richtig / nochmal probieren) -->
+      <div id="feedback-overlay" class="feedback-overlay">
+        <div id="feedback-emoji" class="feedback-emoji"></div>
+        <p id="feedback-text" class="feedback-text"></p>
+      </div>
+    </section>
+
+    <!-- ============ BELOHNUNGSBILDSCHIRM ============ -->
+    <section id="screen-reward" class="screen">
+      <div class="reward-scene">
+        <div class="puddle">
+          <img class="jumper jumper-1" src="assets/images/piglet.svg" alt="Ferkel" />
+          <img class="jumper jumper-2" src="assets/images/piglet.svg" alt="Ferkel" />
+          <span class="splash splash-1">💦</span>
+          <span class="splash splash-2">💦</span>
+        </div>
+        <h2 class="reward-title">Geschafft! 🌟🌟🌟🌟</h2>
+        <p class="reward-subtitle">Alle Freunde springen in die Matschpfütze!</p>
+
+        <!-- Jubelnde Freundes-Truppe (eigene Comic-Tiere) -->
+        <div class="friends-row">
+          <img class="friend" src="assets/images/rabbit.svg" alt="Hase" />
+          <img class="friend" src="assets/images/dog.svg"    alt="Hund" />
+          <img class="friend" src="assets/images/dino.svg"   alt="Dino" />
+          <img class="friend" src="assets/images/pony.svg"   alt="Pony" />
+          <img class="friend" src="assets/images/sheep.svg"  alt="Schaf" />
+          <img class="friend" src="assets/images/cat.svg"    alt="Katze" />
+        </div>
+
+        <div class="reward-video">
+          <div class="video-placeholder" id="reward-video-placeholder">
+            <span class="play-icon">▶</span>
+            <span class="video-label">Belohnungs-Video</span>
+          </div>
+        </div>
+
+        <div class="reward-buttons">
+          <button id="btn-reward-home" class="big-btn big-btn--blue" type="button">Zur Auswahl</button>
+          <button id="btn-reward-next" class="big-btn big-btn--green" type="button">Nächste Stunde ▶</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Reihenfolge wichtig: Basis-Klassen zuerst, GameEngine + Bootstrap zuletzt -->
+  <script src="js/AudioController.js"></script>
+  <script src="js/UIController.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/LevelManager.js"></script>
+  <script src="js/GameEngine.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

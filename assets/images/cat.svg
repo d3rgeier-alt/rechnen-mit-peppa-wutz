@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Original-Katze -->
+  <ellipse cx="50" cy="93" rx="20" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Körper -->
+  <ellipse cx="50" cy="68" rx="21" ry="18" fill="#7cc576" stroke="#5ba055" stroke-width="2.5"/>
+  <!-- Ohren -->
+  <path d="M34 30 l-4 -14 l14 8 z" fill="#f4a259" stroke="#d97e2f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M66 30 l4 -14 l-14 8 z" fill="#f4a259" stroke="#d97e2f" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Kopf -->
+  <circle cx="50" cy="42" r="20" fill="#f4a259" stroke="#d97e2f" stroke-width="2.5"/>
+  <!-- Wangen -->
+  <circle cx="38" cy="47" r="4" fill="#fff" opacity="0.5"/>
+  <circle cx="62" cy="47" r="4" fill="#fff" opacity="0.5"/>
+  <!-- Augen -->
+  <circle cx="43" cy="40" r="4" fill="#fff"/>
+  <circle cx="57" cy="40" r="4" fill="#fff"/>
+  <circle cx="43" cy="41" r="2.4" fill="#2f3b2b"/>
+  <circle cx="57" cy="41" r="2.4" fill="#2f3b2b"/>
+  <!-- Nase + Mund -->
+  <path d="M50 46 l-2.5 2.5 h5 z" fill="#d95f7a"/>
+  <path d="M50 48.5 v2.5 M50 51 q-3 2.5 -6 1 M50 51 q3 2.5 6 1" fill="none" stroke="#b8562f" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Schnurrhaare -->
+  <path d="M30 44 h-10 M30 49 h-11 M70 44 h10 M70 49 h11" stroke="#d97e2f" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

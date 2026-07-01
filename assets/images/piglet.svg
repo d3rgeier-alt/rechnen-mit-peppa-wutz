@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Original-Ferkel (frei gestaltet, kein Markenbezug) -->
+  <ellipse cx="50" cy="92" rx="22" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Beine -->
+  <rect x="38" y="70" width="8" height="18" rx="4" fill="#f48fb1"/>
+  <rect x="54" y="70" width="8" height="18" rx="4" fill="#f48fb1"/>
+  <!-- Körper -->
+  <ellipse cx="50" cy="58" rx="26" ry="22" fill="#f8a9c8" stroke="#e97aa8" stroke-width="2.5"/>
+  <!-- Arme -->
+  <ellipse cx="24" cy="56" rx="8" ry="6" fill="#f8a9c8" stroke="#e97aa8" stroke-width="2"/>
+  <ellipse cx="76" cy="56" rx="8" ry="6" fill="#f8a9c8" stroke="#e97aa8" stroke-width="2"/>
+  <!-- Kopf -->
+  <circle cx="50" cy="34" r="24" fill="#fbb7d1" stroke="#e97aa8" stroke-width="2.5"/>
+  <!-- Ohren -->
+  <path d="M34 16 q-6 -10 4 -12 q6 4 6 12 z" fill="#fbb7d1" stroke="#e97aa8" stroke-width="2"/>
+  <path d="M66 16 q6 -10 -4 -12 q-6 4 -6 12 z" fill="#fbb7d1" stroke="#e97aa8" stroke-width="2"/>
+  <!-- Wangen -->
+  <circle cx="34" cy="40" r="5" fill="#f68bb2" opacity="0.6"/>
+  <circle cx="66" cy="40" r="5" fill="#f68bb2" opacity="0.6"/>
+  <!-- Schnauze -->
+  <ellipse cx="52" cy="38" rx="13" ry="9" fill="#f890b8" stroke="#e97aa8" stroke-width="2"/>
+  <ellipse cx="48" cy="38" rx="2.4" ry="3" fill="#c85f8a"/>
+  <ellipse cx="56" cy="38" rx="2.4" ry="3" fill="#c85f8a"/>
+  <!-- Augen -->
+  <circle cx="42" cy="26" r="4.5" fill="#fff"/>
+  <circle cx="58" cy="26" r="4.5" fill="#fff"/>
+  <circle cx="43" cy="27" r="2.4" fill="#3a2b33"/>
+  <circle cx="59" cy="27" r="2.4" fill="#3a2b33"/>
+  <!-- Lächeln -->
+  <path d="M44 48 q6 6 14 1" fill="none" stroke="#c85f8a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

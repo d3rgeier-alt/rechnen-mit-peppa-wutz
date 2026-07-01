@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Original-Hund -->
+  <ellipse cx="50" cy="93" rx="20" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Körper -->
+  <ellipse cx="50" cy="68" rx="22" ry="19" fill="#7e57c2" stroke="#5e3b9e" stroke-width="2.5"/>
+  <!-- Kopf -->
+  <circle cx="50" cy="42" r="21" fill="#b98a5e" stroke="#96693f" stroke-width="2.5"/>
+  <!-- Schlappohren -->
+  <ellipse cx="28" cy="42" rx="8" ry="15" fill="#8d6440" stroke="#96693f" stroke-width="2"/>
+  <ellipse cx="72" cy="42" rx="8" ry="15" fill="#8d6440" stroke="#96693f" stroke-width="2"/>
+  <!-- Schnauze -->
+  <ellipse cx="50" cy="50" rx="12" ry="9" fill="#e6c9a8"/>
+  <ellipse cx="50" cy="46" rx="4.5" ry="3.6" fill="#3a2b33"/>
+  <!-- Augen -->
+  <circle cx="43" cy="38" r="3.4" fill="#3a2b33"/>
+  <circle cx="57" cy="38" r="3.4" fill="#3a2b33"/>
+  <!-- Mund -->
+  <path d="M50 50 v5 q-4 3 -7 1 M50 55 q4 3 7 1" fill="none" stroke="#7a5638" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Rechnen mit Peppa Wutz",
+  "short_name": "Rechnen",
+  "description": "Lernspiel: Zählen und Rechnen für Kinder von 5 bis 7 Jahren.",
+  "lang": "de",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#AEE0F5",
+  "theme_color": "#F16DA1",
+  "icons": [
+    { "src": "assets/images/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Gummistiefel -->
+  <ellipse cx="52" cy="90" rx="26" ry="4" fill="#000" opacity="0.08"/>
+  <path d="M34 14
+           h20 a6 6 0 0 1 6 6
+           v30
+           q0 6 6 6 h8
+           a14 14 0 0 1 14 14
+           v6 a6 6 0 0 1 -6 6
+           H34 a6 6 0 0 1 -6 -6
+           V20 a6 6 0 0 1 6 -6 z"
+        fill="#ffcf3f" stroke="#e0a400" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Sohle -->
+  <rect x="26" y="72" width="66" height="10" rx="5" fill="#c98a00"/>
+  <!-- Umschlag oben -->
+  <rect x="30" y="14" width="32" height="10" rx="5" fill="#ffe08a" stroke="#e0a400" stroke-width="2.5"/>
+  <!-- Glanz -->
+  <path d="M40 30 v22" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

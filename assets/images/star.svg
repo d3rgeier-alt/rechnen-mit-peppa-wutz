@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Stern -->
+  <path d="M50 10 l11 24 l26 3 l-19 18 l5 26 l-23 -13 l-23 13 l5 -26 l-19 -18 l26 -3 z"
+        fill="#ffd23f" stroke="#e0a800" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="43" cy="45" r="3" fill="#3a2b33"/>
+  <circle cx="57" cy="45" r="3" fill="#3a2b33"/>
+  <path d="M45 54 q5 5 10 0" fill="none" stroke="#3a2b33" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

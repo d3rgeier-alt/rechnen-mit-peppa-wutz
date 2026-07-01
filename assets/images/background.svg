@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <!-- Original gestaltete Wiesen-Szene (kein Markenbezug) -->
+
+  <!-- Himmel -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#7ec8f2"/>
+      <stop offset="70%" stop-color="#bfe6fb"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#a8de6b"/>
+      <stop offset="100%" stop-color="#8ecb4e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+
+  <!-- Wolken -->
+  <g fill="#ffffff">
+    <g opacity="0.95">
+      <ellipse cx="250" cy="90"  rx="46" ry="26"/>
+      <ellipse cx="295" cy="80"  rx="38" ry="30"/>
+      <ellipse cx="205" cy="98"  rx="34" ry="22"/>
+    </g>
+    <g opacity="0.9">
+      <ellipse cx="900" cy="70"  rx="50" ry="28"/>
+      <ellipse cx="950" cy="82"  rx="40" ry="24"/>
+      <ellipse cx="855" cy="82"  rx="34" ry="20"/>
+    </g>
+    <ellipse cx="620" cy="60" rx="40" ry="22" opacity="0.85"/>
+  </g>
+
+  <!-- Ferne Hügel -->
+  <path d="M0 340 q160 -70 340 -30 q200 45 400 5 q220 -45 540 15 V720 H0 Z" fill="#bfe89a"/>
+  <path d="M0 400 q220 -60 460 -20 q240 40 520 0 q160 -25 300 10 V720 H0 Z" fill="url(#hill)"/>
+
+  <!-- Wiese -->
+  <rect y="430" width="1280" height="290" fill="#96d15a"/>
+
+  <!-- Häuschen -->
+  <g transform="translate(150 175)">
+    <rect x="0" y="60" width="120" height="80" fill="#f4d06f" stroke="#d9ad3c" stroke-width="4"/>
+    <path d="M-12 62 L60 12 L132 62 Z" fill="#e07a5f" stroke="#c25e45" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="48" y="96" width="26" height="44" fill="#b5651d"/>
+    <rect x="16" y="80" width="24" height="24" fill="#bfe6fb" stroke="#d9ad3c" stroke-width="3"/>
+    <rect x="82" y="80" width="24" height="24" fill="#bfe6fb" stroke="#d9ad3c" stroke-width="3"/>
+    <line x1="60" y1="12" x2="60" y2="-16" stroke="#8d6e63" stroke-width="3"/>
+    <circle cx="60" cy="-18" r="5" fill="#e07a5f"/>
+  </g>
+
+  <!-- Bäume -->
+  <g transform="translate(70 250)">
+    <rect x="24" y="90" width="16" height="70" fill="#8d6e63"/>
+    <circle cx="32" cy="70" r="46" fill="#6fb43c"/>
+    <circle cx="32" cy="70" r="46" fill="none" stroke="#5b9a30" stroke-width="3"/>
+  </g>
+  <g transform="translate(1080 240)">
+    <rect x="30" y="95" width="16" height="80" fill="#8d6e63"/>
+    <circle cx="38" cy="72" r="52" fill="#6fb43c"/>
+    <circle cx="38" cy="72" r="52" fill="none" stroke="#5b9a30" stroke-width="3"/>
+  </g>
+
+  <!-- Büsche -->
+  <g fill="#7cc043">
+    <ellipse cx="500" cy="470" rx="60" ry="30"/>
+    <ellipse cx="820" cy="480" rx="70" ry="34"/>
+    <ellipse cx="1180" cy="500" rx="80" ry="38"/>
+  </g>
+
+  <!-- Matschpfützen -->
+  <g>
+    <ellipse cx="360" cy="600" rx="90" ry="26" fill="#8d6e57"/>
+    <ellipse cx="360" cy="596" rx="72" ry="18" fill="#7fb8dd"/>
+    <ellipse cx="700" cy="650" rx="120" ry="32" fill="#8d6e57"/>
+    <ellipse cx="700" cy="645" rx="96" ry="22" fill="#7fb8dd"/>
+    <ellipse cx="1000" cy="610" rx="80" ry="24" fill="#8d6e57"/>
+    <ellipse cx="1000" cy="606" rx="62" ry="16" fill="#7fb8dd"/>
+  </g>
+
+  <!-- Blümchen -->
+  <g>
+    <circle cx="220" cy="560" r="6" fill="#ffd23f"/>
+    <circle cx="560" cy="540" r="6" fill="#ff6f91"/>
+    <circle cx="880" cy="560" r="6" fill="#ffffff"/>
+    <circle cx="1120" cy="640" r="6" fill="#ffd23f"/>
+  </g>
+</svg>

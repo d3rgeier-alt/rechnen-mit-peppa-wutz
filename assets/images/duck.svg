@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Entchen -->
+  <ellipse cx="50" cy="90" rx="24" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Körper -->
+  <ellipse cx="48" cy="62" rx="30" ry="22" fill="#ffd23f" stroke="#e0a800" stroke-width="2.5"/>
+  <!-- Flügel -->
+  <path d="M40 58 q18 -6 28 4 q-10 14 -28 6 z" fill="#f7c948" stroke="#e0a800" stroke-width="2"/>
+  <!-- Kopf -->
+  <circle cx="70" cy="38" r="17" fill="#ffd23f" stroke="#e0a800" stroke-width="2.5"/>
+  <!-- Schnabel -->
+  <path d="M84 36 q14 2 12 8 q-6 6 -13 1 z" fill="#f5883b" stroke="#d86e20" stroke-width="2"/>
+  <!-- Auge -->
+  <circle cx="72" cy="34" r="4.5" fill="#fff"/>
+  <circle cx="73" cy="35" r="2.4" fill="#3a2b33"/>
+</svg>

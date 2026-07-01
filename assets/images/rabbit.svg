@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Original-Hase -->
+  <ellipse cx="50" cy="93" rx="20" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Ohren -->
+  <ellipse cx="40" cy="20" rx="6" ry="18" fill="#fdf3ea" stroke="#e3d3c2" stroke-width="2"/>
+  <ellipse cx="60" cy="20" rx="6" ry="18" fill="#fdf3ea" stroke="#e3d3c2" stroke-width="2"/>
+  <ellipse cx="40" cy="20" rx="2.6" ry="12" fill="#f7c0d0"/>
+  <ellipse cx="60" cy="20" rx="2.6" ry="12" fill="#f7c0d0"/>
+  <!-- Körper -->
+  <ellipse cx="50" cy="66" rx="22" ry="20" fill="#4fc3e8" stroke="#2fa5cc" stroke-width="2.5"/>
+  <!-- Kopf -->
+  <circle cx="50" cy="44" r="20" fill="#fdf3ea" stroke="#e3d3c2" stroke-width="2.5"/>
+  <!-- Wangen -->
+  <circle cx="38" cy="48" r="4" fill="#f7c0d0" opacity="0.7"/>
+  <circle cx="62" cy="48" r="4" fill="#f7c0d0" opacity="0.7"/>
+  <!-- Augen -->
+  <circle cx="43" cy="42" r="3.4" fill="#3a2b33"/>
+  <circle cx="57" cy="42" r="3.4" fill="#3a2b33"/>
+  <!-- Nase + Mund -->
+  <path d="M50 48 l-3 3 h6 z" fill="#f78bb0"/>
+  <path d="M50 51 v3 M50 54 q-3 3 -6 1 M50 54 q3 3 6 1" fill="none" stroke="#c98aa0" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

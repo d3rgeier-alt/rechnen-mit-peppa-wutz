@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Ball -->
+  <ellipse cx="50" cy="90" rx="22" ry="3" fill="#000" opacity="0.08"/>
+  <circle cx="50" cy="50" r="34" fill="#ff6f91" stroke="#d84f70" stroke-width="3"/>
+  <!-- farbige Segmente -->
+  <path d="M50 16 a34 34 0 0 1 29 17 l-29 17 z" fill="#5fb4e0"/>
+  <path d="M50 50 l29 17 a34 34 0 0 1 -29 17 z" fill="#8fd18a"/>
+  <path d="M50 50 l-29 17 a34 34 0 0 1 0 -34 z" fill="#ffd23f"/>
+  <!-- Glanz -->
+  <ellipse cx="38" cy="34" rx="7" ry="4" fill="#fff" opacity="0.5" transform="rotate(-30 38 34)"/>
+</svg>

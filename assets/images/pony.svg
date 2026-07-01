@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Original-Pony -->
+  <ellipse cx="50" cy="93" rx="20" ry="4" fill="#000" opacity="0.08"/>
+  <!-- Körper -->
+  <ellipse cx="50" cy="68" rx="22" ry="19" fill="#f7c948" stroke="#d9a920" stroke-width="2.5"/>
+  <!-- Kopf -->
+  <circle cx="50" cy="42" r="21" fill="#e8b06a" stroke="#c98a3f" stroke-width="2.5"/>
+  <!-- Mähne -->
+  <path d="M31 30 q-6 12 0 24 q-8 -4 -8 -14 q0 -8 8 -10 z" fill="#8d5a2b"/>
+  <path d="M50 21 q-10 -2 -16 4 q10 -1 16 3 q6 -4 16 -3 q-6 -6 -16 -4 z" fill="#8d5a2b"/>
+  <!-- Ohren -->
+  <path d="M36 24 l-3 -10 l8 5 z" fill="#e8b06a" stroke="#c98a3f" stroke-width="1.5"/>
+  <path d="M64 24 l3 -10 l-8 5 z" fill="#e8b06a" stroke="#c98a3f" stroke-width="1.5"/>
+  <!-- Schnauze -->
+  <ellipse cx="50" cy="50" rx="11" ry="9" fill="#f2cf9c"/>
+  <ellipse cx="45" cy="51" rx="1.8" ry="2.4" fill="#7a5638"/>
+  <ellipse cx="55" cy="51" rx="1.8" ry="2.4" fill="#7a5638"/>
+  <!-- Augen -->
+  <circle cx="43" cy="39" r="3.4" fill="#3a2b33"/>
+  <circle cx="57" cy="39" r="3.4" fill="#3a2b33"/>
+  <!-- Mund -->
+  <path d="M45 57 q5 3 10 0" fill="none" stroke="#a9743c" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
